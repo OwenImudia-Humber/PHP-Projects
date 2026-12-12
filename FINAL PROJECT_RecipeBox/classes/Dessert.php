@@ -1,6 +1,6 @@
 <?php
 
-require_once 'Recipe.php';
+require_once __DIR__ . '/Recipe.php';
 
 class Dessert extends Recipe
 {
