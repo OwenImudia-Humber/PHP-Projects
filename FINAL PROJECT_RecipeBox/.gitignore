@@ -1,0 +1,14 @@
+# Database credentials
+/config/database.php
+
+# Temporary files
+generate_password.php
+
+# System files
+.DS_Store
+Thumbs.db
+
+
+/config/database.php
+.DS_Store
+Thumbs.db
